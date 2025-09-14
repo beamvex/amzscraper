@@ -9,7 +9,13 @@ const buildOptions = {
   format: 'cjs',
   sourcemap: true,
   minify: false,
-  external: [],
+  external: [
+    'playwright',
+    'playwright-core',
+    'chromium-bidi',
+    'ws',
+    'debug'
+  ],
 };
 
 // Build function

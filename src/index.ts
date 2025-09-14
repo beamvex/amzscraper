@@ -1,1 +1,35 @@
-console.log('Hello World!');
+import { chromium } from 'playwright';
+
+async function main() {
+  try {
+    // Connect to existing Chrome browser on localhost:2046
+    const browser = await chromium.connectOverCDP('http://localhost:2046');
+    
+    // Get the default context and page
+    const contexts = browser.contexts();
+    let page;
+    
+    if (contexts.length > 0) {
+      const pages = contexts[0].pages();
+      page = pages.length > 0 ? pages[0] : await contexts[0].newPage();
+    } else {
+      const context = await browser.newContext();
+      page = await context.newPage();
+    }
+    
+    // Navigate to amazon.com
+    console.log('Navigating to amazon.com...');
+    await page.goto('https://amazon.com');
+    
+    console.log('Successfully navigated to Amazon!');
+    console.log('Page title:', await page.title());
+    
+    // Keep the connection alive for a moment to see the result
+    await page.waitForTimeout(2000);
+    
+  } catch (error) {
+    console.error('Error connecting to browser or navigating:', error);
+  }
+}
+
+main();
