@@ -16,20 +16,21 @@ export async function runASearch(page: Page) {
 
   //await page.waitForTimeout(2000);
 
-  fs.writeFileSync('results.html', await results.innerHTML());
-  //await results.waitForSelector('a');
-  //const hits = await results.locator('a').all();
+  fs.writeFileSync('results.txt', '');
 
-  //console.log('Found', hits.length, 'links');
+  const hits = await results.locator('a h2').all();
 
-  //for (const hit of hits) {
-  //console.log(await href.textContent());
-  /*
+  console.log('Found', hits.length, 'links');
+
+  for (const hit of hits) {
+    console.log(await hit.textContent());
+    fs.appendFileSync('results.txt', (await hit.textContent()) + '\n');
+    /*
     try {
       console.log(await href.getAttribute('href', { timeout: 1000 }));
     } catch (error) {
       console.error(error);
     }
     */
-  //}
+  }
 }
