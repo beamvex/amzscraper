@@ -1,0 +1,179 @@
+{
+  "Computers & Accessories": {
+    "Laptops": [
+      "Traditional Laptops",
+      "Gaming Laptops",
+      "2-in-1 Laptops",
+      "Ultrabooks",
+      "Chromebooks",
+      "MacBooks"
+    ],
+    "Laptop Accessories": [
+      "Laptop Bags & Sleeves",
+      "Docking Stations",
+      "Cooling Pads",
+      "Laptop Stands",
+      "Chargers & Batteries"
+    ],
+    "Desktops": [
+      "All-in-One Computers",
+      "Gaming Desktops",
+      "Tower PCs",
+      "Mini PCs",
+      "Workstations"
+    ],
+    "Desktop Accessories": ["External Storage", "Keyboards & Mice", "Monitors"]
+  },
+  "Computer Components": {
+    "Core Components": [
+      "Processors (CPUs)",
+      "Motherboards",
+      "Graphics Cards (GPUs)",
+      "RAM (Memory)",
+      "Storage Devices (SSD, HDD)"
+    ],
+    "Power & Cooling": [
+      "Power Supplies (PSU)",
+      "CPU Coolers (Air/Liquid)",
+      "Case Fans",
+      "Thermal Paste"
+    ],
+    "Cases & Accessories": [
+      "PC Cases",
+      "RGB Lighting Kits",
+      "Cable Management Tools",
+      "PC Tool Kits",
+      "Anti-Static Equipment"
+    ]
+  },
+  "Peripherals & Input Devices": {
+    "Keyboards": [
+      "Mechanical Keyboards",
+      "Wireless Keyboards",
+      "Ergonomic Keyboards",
+      "Gaming Keyboards"
+    ],
+    "Mice & Pointing Devices": [
+      "Wired Mice",
+      "Wireless Mice",
+      "Gaming Mice",
+      "Trackballs",
+      "Stylus & Drawing Tablets"
+    ],
+    "Mousepads & Accessories": [
+      "Extended Mousepads",
+      "RGB Mousepads",
+      "Wrist Rests"
+    ]
+  },
+  "Monitors & Display": {
+    "Monitors": [
+      "Full HD Monitors",
+      "4K Monitors",
+      "Gaming Monitors (144Hz+)",
+      "Ultrawide Monitors",
+      "Touchscreen Monitors",
+      "Portable Monitors"
+    ],
+    "Monitor Accessories": [
+      "Mounts & Arms",
+      "Privacy Screens",
+      "Monitor Stands"
+    ]
+  },
+  "Audio & Video": {
+    "Headsets & Headphones": [
+      "Gaming Headsets",
+      "Wireless Headphones",
+      "Noise Cancelling Headphones"
+    ],
+    "Speakers & Microphones": [
+      "Computer Speakers",
+      "USB Microphones",
+      "Conference Mics",
+      "Webcam Microphones"
+    ],
+    "Webcams & Streaming": [
+      "Webcams (1080p / 4K)",
+      "Streaming Cameras",
+      "Ring Lights",
+      "Capture Cards"
+    ]
+  },
+  "Networking": {
+    "Devices": [
+      "WiFi Routers",
+      "Mesh WiFi Systems",
+      "Modems",
+      "Network Switches",
+      "Ethernet Cables",
+      "USB WiFi Adapters",
+      "Range Extenders"
+    ]
+  },
+  "Gaming & VR": {
+    "Gaming Devices": [
+      "Gaming PCs",
+      "Gaming Laptops",
+      "Graphics Cards",
+      "Gaming Monitors",
+      "Game Controllers",
+      "Gaming Chairs",
+      "VR Headsets",
+      "Capture Cards",
+      "RGB Lighting & Accessories"
+    ]
+  },
+  "Software": {
+    "Types": [
+      "Operating Systems (Windows, Linux)",
+      "Office Suites",
+      "Creative Software",
+      "Antivirus & Security",
+      "Utility Software",
+      "Game Subscription Services"
+    ]
+  },
+  "Data Storage & Media": [
+    "External SSDs",
+    "External Hard Drives",
+    "USB Flash Drives",
+    "SD Cards",
+    "Network Attached Storage (NAS)",
+    "Cloud Storage Subscriptions"
+  ],
+  "Books & Learning": [
+    "Programming Books",
+    "Computer Science Textbooks",
+    "IT Certifications",
+    "Raspberry Pi & Arduino Guides",
+    "Software Development & Engineering"
+  ],
+  "Office & Ergonomics": {
+    "Desks": ["Computer Desks", "Gaming Desks", "Standing Desks"],
+    "Chairs": ["Ergonomic Chairs", "Gaming Chairs"],
+    "Accessories": [
+      "Monitor Risers",
+      "Footrests",
+      "Desk Lamps",
+      "Cable Organizers"
+    ]
+  },
+  "Cables & Accessories": [
+    "HDMI Cables",
+    "DisplayPort Cables",
+    "USB Cables",
+    "SATA & Power Cables",
+    "Extension Cords",
+    "Surge Protectors",
+    "USB Hubs",
+    "USB-C Hubs"
+  ],
+  "Cleaning & Maintenance": [
+    "Screen Cleaners",
+    "Compressed Air Dusters",
+    "Keyboard Cleaners",
+    "Cable Ties",
+    "Anti-Static Wrist Straps"
+  ]
+}
