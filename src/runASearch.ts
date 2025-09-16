@@ -16,15 +16,29 @@ export async function runASearch(page: Page) {
 
   //await page.waitForTimeout(2000);
 
-  fs.writeFileSync('results.txt', '');
-
   const hits = await results.locator('a h2').all();
 
   console.log('Found', hits.length, 'links');
 
   for (const hit of hits) {
     console.log(await hit.textContent());
-    fs.appendFileSync('results.txt', (await hit.textContent()) + '\n');
+
+    // Get the parent <a> element which contains the href
+    const linkElement = hit.locator('xpath=..');
+    const url =
+      'https://www.amazon.com' + (await linkElement.getAttribute('href'));
+
+    console.log(url);
+
+    if (url) {
+      await page.goto(url);
+
+      await page.waitForSelector('span.navFooterBackToTopText');
+
+      fs.writeFileSync('pdp.html', await page.content());
+
+      return;
+    }
     /*
     try {
       console.log(await href.getAttribute('href', { timeout: 1000 }));
