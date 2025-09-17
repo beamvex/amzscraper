@@ -63,36 +63,40 @@ export function htmlToJson(html: string, options: ConversionOptions = {}): HtmlN
         }
       }
 
-      // Process child nodes
+      // Process child nodes - separate elements from text
       const children: HtmlNode[] = [];
+      let combinedTextContent = '';
+      
       for (let i = 0; i < element.childNodes.length; i++) {
-        const childJson = nodeToJson(element.childNodes[i], depth + 1);
-        if (childJson) {
-          children.push(childJson);
+        const child = element.childNodes[i];
+        
+        if (child.nodeType === dom.window.Node.ELEMENT_NODE) {
+          const childJson = nodeToJson(child, depth + 1);
+          if (childJson) {
+            children.push(childJson);
+          }
+        } else if (child.nodeType === dom.window.Node.TEXT_NODE && includeTextNodes) {
+          const textContent = preserveWhitespace 
+            ? child.textContent || ''
+            : (child.textContent || '').trim();
+          
+          if (textContent) {
+            combinedTextContent += (combinedTextContent ? ' ' : '') + textContent;
+          }
         }
       }
 
+      // If this is a leaf node (no element children) and has text content, add it
+      if (children.length === 0 && combinedTextContent) {
+        result.textContent = combinedTextContent;
+      }
+      
+      // Only add children if there are element children
       if (children.length > 0) {
         result.children = children;
       }
 
       return result;
-    }
-    
-    // Handle text nodes
-    else if (node.nodeType === dom.window.Node.TEXT_NODE && includeTextNodes) {
-      const textContent = preserveWhitespace 
-        ? node.textContent || ''
-        : (node.textContent || '').trim();
-      
-      // Skip empty text nodes unless preserving whitespace
-      if (!textContent && !preserveWhitespace) {
-        return null;
-      }
-
-      return {
-        textContent: textContent
-      };
     }
 
     return null;

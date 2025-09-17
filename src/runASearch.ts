@@ -41,19 +41,28 @@ export async function runASearch(page: Page) {
 
       // Extract structured data from the product page
       const productData = extractAmazonProductData(htmlContent);
-      console.log('Extracted product data:', JSON.stringify(productData, null, 2));
-      
+      console.log(
+        'Extracted product data:',
+        JSON.stringify(productData, null, 2)
+      );
+
       // Save structured data as JSON
-      fs.writeFileSync('product-data.json', JSON.stringify(productData, null, 2));
+      fs.writeFileSync(
+        'product-data.json',
+        JSON.stringify(productData, null, 2)
+      );
 
       // Also convert full HTML to JSON structure (optional, for debugging)
       const htmlJson = htmlToJson(htmlContent, {
-        includeAttributes: false,
+        includeAttributes: true,
         includeTextNodes: true,
-        maxDepth: 5,
-        excludeTags: ['script', 'style', 'noscript', 'meta', 'link']
+        maxDepth: 500,
+        excludeTags: ['script', 'style', 'noscript', 'meta', 'link'],
       });
-      fs.writeFileSync('html-structure.json', JSON.stringify(htmlJson, null, 2));
+      fs.writeFileSync(
+        'html-structure.json',
+        JSON.stringify(htmlJson, null, 2)
+      );
 
       return;
     }
