@@ -14,7 +14,11 @@ const buildOptions = {
     'playwright-core',
     'chromium-bidi',
     'ws',
-    'debug'
+    'debug',
+    'jsdom',
+    'canvas',
+    'utf-8-validate',
+    'bufferutil'
   ],
 };
 

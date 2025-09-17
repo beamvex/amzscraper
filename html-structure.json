@@ -1,0 +1,1160 @@
+{
+  "tagName": "body",
+  "children": [
+    {
+      "tagName": "div",
+      "children": [
+        {
+          "tagName": "img"
+        },
+        {
+          "tagName": "a"
+        },
+        {
+          "tagName": "nav",
+          "children": [
+            {
+              "tagName": "h2",
+              "children": [
+                {
+                  "textContent": "Skip to"
+                }
+              ]
+            },
+            {
+              "tagName": "ul",
+              "children": [
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tagName": "hr"
+            },
+            {
+              "tagName": "h2",
+              "children": [
+                {
+                  "textContent": "Keyboard shortcuts"
+                }
+              ]
+            },
+            {
+              "tagName": "ul",
+              "children": [
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "button"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "button"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tagName": "div",
+              "children": [
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tagName": "header",
+          "children": [
+            {
+              "tagName": "div",
+              "children": [
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tagName": "a"
+        },
+        {
+          "tagName": "div",
+          "children": [
+            {
+              "tagName": "div",
+              "children": [
+                {
+                  "tagName": "span",
+                  "children": [
+                    {
+                      "tagName": "h1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tagName": "div",
+              "children": [
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "input"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tagName": "div"
+    },
+    {
+      "tagName": "input"
+    },
+    {
+      "tagName": "div",
+      "children": [
+        {
+          "tagName": "div",
+          "children": [
+            {
+              "tagName": "br"
+            },
+            {
+              "tagName": "div",
+              "children": [
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "table"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                }
+              ]
+            },
+            {
+              "tagName": "div",
+              "children": [
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "div"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tagName": "br"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tagName": "div",
+      "children": [
+        {
+          "tagName": "a",
+          "children": [
+            {
+              "tagName": "div",
+              "children": [
+                {
+                  "tagName": "span",
+                  "children": [
+                    {
+                      "textContent": "Back to top"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tagName": "div",
+          "children": [
+            {
+              "tagName": "div",
+              "children": [
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "ul"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "ul"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "ul"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "div"
+                },
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "ul"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tagName": "div"
+        },
+        {
+          "tagName": "div",
+          "children": [
+            {
+              "tagName": "span",
+              "children": [
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tagName": "span",
+              "children": [
+                {
+                  "tagName": "div",
+                  "children": [
+                    {
+                      "tagName": "div"
+                    },
+                    {
+                      "tagName": "a"
+                    },
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tagName": "div",
+          "children": [
+            {
+              "tagName": "div",
+              "children": [
+                {
+                  "tagName": "ul",
+                  "children": [
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "ul",
+                  "children": [
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "ul",
+                  "children": [
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "ul",
+                  "children": [
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    },
+                    {
+                      "tagName": "li"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tagName": "div",
+          "children": [
+            {
+              "tagName": "ul",
+              "children": [
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "a"
+                    }
+                  ]
+                },
+                {
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "tagName": "span"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tagName": "span",
+              "children": [
+                {
+                  "textContent": "© 1996-2025, Amazon.com, Inc. or its affiliates"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tagName": "div"
+    },
+    {
+      "tagName": "div",
+      "children": [
+        {
+          "tagName": "form",
+          "children": [
+            {
+              "tagName": "input"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tagName": "div"
+    }
+  ]
+}
