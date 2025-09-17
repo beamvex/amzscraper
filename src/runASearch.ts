@@ -1,5 +1,6 @@
 import { Page } from 'playwright';
 import fs from 'fs';
+import { extractAmazonProductData, htmlToJson } from './htmlToJson';
 
 export async function runASearch(page: Page) {
   console.log('Running a search...');
@@ -35,7 +36,24 @@ export async function runASearch(page: Page) {
 
       await page.waitForSelector('span.navFooterBackToTopText');
 
-      fs.writeFileSync('pdp.html', await page.content());
+      const htmlContent = await page.content();
+      fs.writeFileSync('pdp.html', htmlContent);
+
+      // Extract structured data from the product page
+      const productData = extractAmazonProductData(htmlContent);
+      console.log('Extracted product data:', JSON.stringify(productData, null, 2));
+      
+      // Save structured data as JSON
+      fs.writeFileSync('product-data.json', JSON.stringify(productData, null, 2));
+
+      // Also convert full HTML to JSON structure (optional, for debugging)
+      const htmlJson = htmlToJson(htmlContent, {
+        includeAttributes: false,
+        includeTextNodes: true,
+        maxDepth: 5,
+        excludeTags: ['script', 'style', 'noscript', 'meta', 'link']
+      });
+      fs.writeFileSync('html-structure.json', JSON.stringify(htmlJson, null, 2));
 
       return;
     }
