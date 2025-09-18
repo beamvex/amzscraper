@@ -2,12 +2,12 @@ import { Page } from 'playwright';
 import fs from 'fs';
 import { extractAmazonProductData, htmlToJson } from './htmlToJson';
 
-export async function runASearch(page: Page) {
+export async function runASearch(page: Page, searchTerm: string) {
   console.log('Running a search...');
 
   const searchBox = page.locator('#twotabsearchtextbox');
 
-  await searchBox.fill('hello');
+  await searchBox.fill(searchTerm);
 
   await page.keyboard.press('Enter');
 
@@ -64,14 +64,22 @@ export async function runASearch(page: Page) {
         JSON.stringify(htmlJson, null, 2)
       );
 
+      // walk json and save all text content to one text file
+      const textContent = walkJson(htmlJson);
+      fs.writeFileSync('text-content.txt', textContent);
+
       return;
     }
-    /*
-    try {
-      console.log(await href.getAttribute('href', { timeout: 1000 }));
-    } catch (error) {
-      console.error(error);
-    }
-    */
   }
+}
+function walkJson(htmlJson: any) {
+  let textContent = '';
+  for (const [key, value] of Object.entries(htmlJson)) {
+    if (typeof value === 'string') {
+      textContent += value + '\n';
+    } else if (typeof value === 'object' && value !== null) {
+      textContent += walkJson(value);
+    }
+  }
+  return textContent;
 }

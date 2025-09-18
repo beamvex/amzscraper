@@ -1,39 +1,56 @@
-import { chromium } from 'playwright';
-import { runASearch } from './runASearch';
+import fs from 'fs';
+import { crawlAmazon } from './crawlAmazon';
+
+interface CategoryStructure {
+  [key: string]: any;
+}
+
+function walkCategories(
+  categories: CategoryStructure,
+  parentPath: string = ''
+) {
+  const results: string[] = [];
+
+  for (const [key, value] of Object.entries(categories)) {
+    const currentPath = parentPath ? `${parentPath} > ${key}` : key;
+
+    if (Array.isArray(value)) {
+      // If it's an array, these are leaf categories
+      value.forEach(item => {
+        results.push(`${currentPath} > ${item}`);
+      });
+    } else if (typeof value === 'object' && value !== null) {
+      // If it's an object, recurse deeper
+      results.push(...walkCategories(value, currentPath));
+    } else {
+      // If it's a primitive value
+      results.push(currentPath);
+    }
+  }
+
+  return results;
+}
 
 async function main() {
-  try {
-    // Connect to existing Chrome browser on localhost:2046
-    const browser = await chromium.connectOverCDP('http://localhost:2046');
+  const categories = fs.readFileSync('categories.json', 'utf-8');
+  const categoryList = JSON.parse(categories);
 
-    // Get the default context and page
-    const contexts = browser.contexts();
-    let page;
+  console.log('Walking through all categories:');
+  console.log('================================');
 
-    if (contexts.length > 0) {
-      const pages = contexts[0].pages();
-      page = pages.length > 0 ? pages[0] : await contexts[0].newPage();
-    } else {
-      const context = await browser.newContext();
-      page = await context.newPage();
-    }
+  const allCategories = walkCategories(categoryList);
 
-    // Navigate to amazon.com
-    console.log('Navigating to amazon.com...');
-    await page.goto('https://amazon.com');
-
-    console.log('Successfully navigated to Amazon!');
-    console.log('Page title:', await page.title());
-
-    await runASearch(page);
-
-    // Keep the connection alive for a moment to see the result
-    await page.waitForTimeout(2000);
-
-    await browser.close();
-  } catch (error) {
-    console.error('Error connecting to browser or navigating:', error);
+  for (let i = 0; i < allCategories.length; i++) {
+    console.log(`${i + 1}. ${allCategories[i]}`);
+    await crawlAmazon(allCategories[i]);
+    return;
   }
+
+  console.log(`\nTotal categories found: ${allCategories.length}`);
+
+  // Also save the flattened categories to a file
+  fs.writeFileSync('flattened-categories.txt', allCategories.join('\n'));
+  console.log('Saved flattened categories to flattened-categories.txt');
 }
 
 main();
