@@ -18,7 +18,7 @@ async function getBrowserPage() {
   return { page, browser };
 }
 
-export async function crawlAmazon(searchTerm: string) {
+export async function crawlAmazon(searchTerm: string, fullPath: string) {
   try {
     // Connect to existing Chrome browser on localhost:2046
     var { page, browser } = await getBrowserPage();
@@ -30,7 +30,7 @@ export async function crawlAmazon(searchTerm: string) {
     console.log('Successfully navigated to Amazon!');
     console.log('Page title:', await page.title());
 
-    await runASearch(page, searchTerm);
+    await runASearch(page, searchTerm, fullPath);
 
     // Keep the connection alive for a moment to see the result
     await page.waitForTimeout(2000);

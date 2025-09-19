@@ -2,7 +2,11 @@ import { Page } from 'playwright';
 import fs from 'fs';
 import { extractAmazonProductData, htmlToJson } from './htmlToJson';
 
-export async function runASearch(page: Page, searchTerm: string) {
+export async function runASearch(
+  page: Page,
+  searchTerm: string,
+  outputDir: string
+) {
   console.log('Running a search...');
 
   const searchBox = page.locator('#twotabsearchtextbox');
@@ -19,18 +23,30 @@ export async function runASearch(page: Page, searchTerm: string) {
 
   console.log('Found', hits.length, 'links');
 
+  const resultData: Array<Record<string, any>> = [];
+
   for (const hit of hits) {
-    console.log(await hit.textContent());
+    //console.log(await hit.textContent());
 
     // Get the parent <a> element which contains the href
     const linkElement = hit.locator('xpath=..');
     const url =
       'https://www.amazon.com' + (await linkElement.getAttribute('href'));
 
-    console.log(url);
+    //console.log(url);
 
-    await crawlProductPage(page, url);
+    resultData.push({
+      url: url,
+      title: await hit.textContent(),
+    });
+
+    //await crawlProductPage(page, url);
   }
+
+  fs.writeFileSync(
+    outputDir + '/results.json',
+    JSON.stringify(resultData, null, 2)
+  );
 }
 
 async function crawlProductPage(page: Page, url: string) {
