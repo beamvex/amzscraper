@@ -15,8 +15,6 @@ export async function runASearch(page: Page, searchTerm: string) {
 
   const results = await page.locator('div.s-result-list').first();
 
-  //await page.waitForTimeout(2000);
-
   const hits = await results.locator('a h2').all();
 
   console.log('Found', hits.length, 'links');
@@ -31,45 +29,41 @@ export async function runASearch(page: Page, searchTerm: string) {
 
     console.log(url);
 
-    if (url) {
-      await page.goto(url);
+    await crawlProductPage(page, url);
+  }
+}
 
-      await page.waitForSelector('span.navFooterBackToTopText');
+async function crawlProductPage(page: Page, url: string) {
+  if (url) {
+    await page.goto(url);
 
-      const htmlContent = await page.content();
-      fs.writeFileSync('pdp.html', htmlContent);
+    await page.waitForSelector('span.navFooterBackToTopText');
 
-      // Extract structured data from the product page
-      const productData = extractAmazonProductData(htmlContent);
-      console.log(
-        'Extracted product data:',
-        JSON.stringify(productData, null, 2)
-      );
+    const htmlContent = await page.content();
+    fs.writeFileSync('pdp.html', htmlContent);
 
-      // Save structured data as JSON
-      fs.writeFileSync(
-        'product-data.json',
-        JSON.stringify(productData, null, 2)
-      );
+    // Extract structured data from the product page
+    const productData = extractAmazonProductData(htmlContent);
+    console.log(
+      'Extracted product data:',
+      JSON.stringify(productData, null, 2)
+    );
 
-      // Also convert full HTML to JSON structure (optional, for debugging)
-      const htmlJson = htmlToJson(htmlContent, {
-        includeAttributes: true,
-        includeTextNodes: true,
-        maxDepth: 500,
-        excludeTags: ['script', 'style', 'noscript', 'meta', 'link'],
-      });
-      fs.writeFileSync(
-        'html-structure.json',
-        JSON.stringify(htmlJson, null, 2)
-      );
+    // Save structured data as JSON
+    fs.writeFileSync('product-data.json', JSON.stringify(productData, null, 2));
 
-      // walk json and save all text content to one text file
-      const textContent = walkJson(htmlJson);
-      fs.writeFileSync('text-content.txt', textContent);
+    // Also convert full HTML to JSON structure (optional, for debugging)
+    const htmlJson = htmlToJson(htmlContent, {
+      includeAttributes: true,
+      includeTextNodes: true,
+      maxDepth: 500,
+      excludeTags: ['script', 'style', 'noscript', 'meta', 'link'],
+    });
+    fs.writeFileSync('html-structure.json', JSON.stringify(htmlJson, null, 2));
 
-      return;
-    }
+    // walk json and save all text content to one text file
+    const textContent = walkJson(htmlJson);
+    fs.writeFileSync('text-content.txt', textContent);
   }
 }
 
