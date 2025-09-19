@@ -41,9 +41,24 @@ async function main() {
   const allCategories = walkCategories(categoryList);
 
   for (let i = 0; i < allCategories.length; i++) {
+    const currentPath = 'categories > ' + allCategories[i].replace('/', ' ');
     console.log(`${i + 1}. ${allCategories[i]}`);
-    await crawlAmazon(allCategories[i]);
-    return;
+
+    const dirs = currentPath.split(' > ');
+    const fullPath = dirs.reduce((acc, dir) => {
+      const path = acc.startsWith('.')
+        ? acc + '/' + dir
+        : '.' + acc + '/' + dir;
+      if (!fs.existsSync(path)) {
+        fs.mkdirSync(path);
+      }
+      return path;
+    }, '');
+
+    console.log(fullPath);
+
+    //await crawlAmazon(allCategories[i]);
+    //return;
   }
 
   console.log(`\nTotal categories found: ${allCategories.length}`);

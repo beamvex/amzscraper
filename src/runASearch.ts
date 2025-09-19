@@ -72,10 +72,11 @@ export async function runASearch(page: Page, searchTerm: string) {
     }
   }
 }
+
 function walkJson(htmlJson: any) {
   let textContent = '';
   for (const [key, value] of Object.entries(htmlJson)) {
-    if (typeof value === 'string') {
+    if (key === 'textContent') {
       textContent += value + '\n';
     } else if (typeof value === 'object' && value !== null) {
       textContent += walkJson(value);
