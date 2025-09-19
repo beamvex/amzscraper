@@ -58,7 +58,6 @@ async function main() {
     console.log(fullPath);
 
     await crawlAmazon(allCategories[i], fullPath);
-    return;
   }
 
   console.log(`\nTotal categories found: ${allCategories.length}`);
